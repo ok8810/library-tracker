@@ -1,21 +1,6 @@
 {
-  "updated_at": "2026-11-30T15:16:13.528273+00:00",
+  "updated_at": "2026-12-01T08:30:35.123491+00:00",
   "loans": [
-    {
-      "member": "パパ",
-      "title": "Claude Code実践入門 Agentic Coding [生成AI深掘りガイド]",
-      "due_date": "2026/11/28"
-    },
-    {
-      "member": "ママ",
-      "title": "AIが化ける問題解決の全技術 10倍差がつく「思考の補助線」-インプット、プロセス、アウトプットの型",
-      "due_date": "2026/11/28"
-    },
-    {
-      "member": "パパ",
-      "title": "すぐに使えるビジネス教養宗教",
-      "due_date": "2026/11/29"
-    },
     {
       "member": "パパ",
       "title": "採用を成功に導く面接官超入門 失敗しない「見極め&動機づけ」の実践スキル [BUSINESS BOOKS]",
@@ -195,43 +180,40 @@
       "member": "ママ",
       "title": "保育園児のためのおうちモンテッソーリ",
       "due_date": "2026/12/12"
-    }
-  ],
-  "reservations": [
+    },
     {
       "member": "パパ",
       "title": "THE TEAM5つの法則 [NEWSPICKS BOOK]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/04"
+      "due_date": "2026/12/15"
     },
     {
       "member": "ママ",
       "title": "ハイキュー!! 1 [ジャンプ・コミックス] [日向と影山]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/04"
-    },
-    {
-      "member": "ママ",
-      "title": "機嫌のいいママになりたい! 更年期VS反抗期 母と娘のキレない関係 [コドモエBOOKS]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/05"
+      "due_date": "2026/12/15"
     },
     {
       "member": "ママ",
       "title": "ハイキュー!! 6 [ジャンプ・コミックス] [ザ・セッター対決]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/05"
+      "due_date": "2026/12/15"
     },
     {
       "member": "ママ",
       "title": "ハイキュー!! 7 [ジャンプ・コミックス] [進化]",
-      "status": "準備できました",
+      "due_date": "2026/12/15"
+    },
+    {
+      "member": "ママ",
+      "title": "機嫌のいいママになりたい! 更年期VS反抗期 母と娘のキレない関係 [コドモエBOOKS]",
+      "due_date": "2026/12/15"
+    }
+  ],
+  "reservations": [
+    {
+      "member": "ママ",
+      "title": "ハイキュー!! 8 [ジャンプ・コミックス] [脱・“孤独の王様”]",
+      "status": "移送中",
       "queue_rank": "",
-      "pickup_deadline": "2026/12/05"
+      "pickup_deadline": ""
     },
     {
       "member": "パパ",
@@ -251,7 +233,7 @@
       "member": "ママ",
       "title": "ハイキュー!! 2 [ジャンプ・コミックス] [頂の景色]",
       "status": "予約解除可能",
-      "queue_rank": "2 / 3",
+      "queue_rank": "1 / 2",
       "pickup_deadline": ""
     },
     {
@@ -259,13 +241,6 @@
       "title": "ハイキュー!! 3 [ジャンプ・コミックス] [チーム烏野、始動]",
       "status": "予約解除可能",
       "queue_rank": "2 / 3",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "ママ",
-      "title": "ハイキュー!! 8 [ジャンプ・コミックス] [脱・“孤独の王様”]",
-      "status": "予約解除可能",
-      "queue_rank": "1 / 1",
       "pickup_deadline": ""
     },
     {
