@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T11:41:44.988233+00:00",
+  "updated_at": "2026-12-01T15:56:10.616384+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -269,6 +269,69 @@
       "title": "キングダム 72 [ヤングジャンプコミックス]",
       "status": "予約解除可能",
       "queue_rank": "35 / 35",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 2 [BEAM COMIX]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 3 [BEAM COMIX]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 4 [BEAM COMIX]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 5 [HARTA COMIX]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 6 [HARTA COMIX]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 7 [HARTA COMIX]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 8 [HARTA COMIX]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 9 [HARTA COMIX]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 10 [HARTA COMIX]",
+      "status": "予約解除可能",
+      "queue_rank": "",
       "pickup_deadline": ""
     },
     {
