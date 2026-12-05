@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:15:14.118643+00:00",
+  "updated_at": "2026-12-05T23:58:24.044485+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -293,6 +293,13 @@
       "pickup_deadline": ""
     },
     {
+      "member": "パパ",
+      "title": "部下としてのAI 世界一流エンジニアの進化術",
+      "status": "予約解除可能",
+      "queue_rank": "5 / 5",
+      "pickup_deadline": ""
+    },
+    {
       "member": "ママ",
       "title": "ハイキュー!! 2 [ジャンプ・コミックス] [頂の景色]",
       "status": "予約解除可能",
@@ -304,6 +311,41 @@
       "title": "ハイキュー!! 3 [ジャンプ・コミックス] [チーム烏野、始動]",
       "status": "予約解除可能",
       "queue_rank": "2 / 4",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ママ",
+      "title": "ハイキュー!! 9 [ジャンプ・コミックス] [欲]",
+      "status": "予約解除可能",
+      "queue_rank": "3 / 3",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ママ",
+      "title": "ハイキュー!! 10 [ジャンプ・コミックス] [月の出]",
+      "status": "予約解除可能",
+      "queue_rank": "3 / 3",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ママ",
+      "title": "ハイキュー!! 11 [ジャンプ・コミックス] [上]",
+      "status": "予約解除可能",
+      "queue_rank": "1 / 1",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ママ",
+      "title": "ハイキュー!! 12 [ジャンプ・コミックス] [試合開始!!]",
+      "status": "予約解除可能",
+      "queue_rank": "1 / 1",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ママ",
+      "title": "ハイキュー!! 13 [ジャンプ・コミックス] [アソビバ]",
+      "status": "予約解除可能",
+      "queue_rank": "1 / 1",
       "pickup_deadline": ""
     },
     {
