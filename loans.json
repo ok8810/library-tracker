@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:51:54.874953+00:00",
+  "updated_at": "2026-12-06T01:38:48.901796+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -279,6 +279,20 @@
       "pickup_deadline": "2026/12/09"
     },
     {
+      "member": "ママ",
+      "title": "ハイキュー!! 12 [ジャンプ・コミックス] [試合開始!!]",
+      "status": "移送中",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ママ",
+      "title": "ハイキュー!! 13 [ジャンプ・コミックス] [アソビバ]",
+      "status": "移送中",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
       "member": "パパ",
       "title": "Claude Code徹底活用術 あらゆる仕事が爆速化する",
       "status": "予約解除可能",
@@ -330,20 +344,6 @@
     {
       "member": "ママ",
       "title": "ハイキュー!! 11 [ジャンプ・コミックス] [上]",
-      "status": "予約解除可能",
-      "queue_rank": "1 / 1",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "ママ",
-      "title": "ハイキュー!! 12 [ジャンプ・コミックス] [試合開始!!]",
-      "status": "予約解除可能",
-      "queue_rank": "1 / 1",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "ママ",
-      "title": "ハイキュー!! 13 [ジャンプ・コミックス] [アソビバ]",
       "status": "予約解除可能",
       "queue_rank": "1 / 1",
       "pickup_deadline": ""
