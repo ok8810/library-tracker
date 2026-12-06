@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:47:42.840762+00:00",
+  "updated_at": "2026-12-06T10:15:38.601325+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -374,6 +374,27 @@
     {
       "member": "ほの",
       "title": "おうちで作れるダンジョン飯 公式レシピブック",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "れいぞうこのなつやすみ [とっておきのどうわ]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "マリはすてきじゃない魔女",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "キャベたまたんていなぞのゆうかいじけん [新・ともだちぶんこ] [[キャベたまたんていシリーズ]]",
       "status": "予約解除可能",
       "queue_rank": "",
       "pickup_deadline": ""
