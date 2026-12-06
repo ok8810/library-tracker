@@ -1,96 +1,6 @@
 {
-  "updated_at": "2026-12-06T03:51:41.424477+00:00",
+  "updated_at": "2026-12-06T07:17:01.147054+00:00",
   "loans": [
-    {
-      "member": "パパ",
-      "title": "採用を成功に導く面接官超入門 失敗しない「見極め&動機づけ」の実践スキル [BUSINESS BOOKS]",
-      "due_date": "2026/12/01"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 15 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/03"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 18 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/03"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 19 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/03"
-    },
-    {
-      "member": "パパ",
-      "title": "本好きの下剋上 ハンネローレの貴族院5年生3",
-      "due_date": "2026/12/05"
-    },
-    {
-      "member": "はる",
-      "title": "怪盗レッド 11 [角川つばさ文庫] [アスカ、先輩になる☆の巻]",
-      "due_date": "2026/12/05"
-    },
-    {
-      "member": "はる",
-      "title": "キングダム 69 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/05"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 16 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/05"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 17 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/05"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 22 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/05"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 23 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/05"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 24 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/05"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 25 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/05"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 26 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/05"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 27 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/05"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 28 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/05"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 20 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/10"
-    },
-    {
-      "member": "ほの",
-      "title": "ゴールデンカムイ 21 [ヤングジャンプコミックス]",
-      "due_date": "2026/12/10"
-    },
     {
       "member": "パパ",
       "title": "コンサル一年目が学ぶこと",
@@ -114,11 +24,6 @@
     {
       "member": "ママ",
       "title": "ハイキュー!! 5 [ジャンプ・コミックス] [IH突入!]",
-      "due_date": "2026/12/11"
-    },
-    {
-      "member": "ママ",
-      "title": "好きなものを食べて・飲んで中性脂肪・コレステロールを減らすスゴ技100 脂質異常症専門医が教える!",
       "due_date": "2026/12/11"
     },
     {
@@ -205,93 +110,134 @@
       "member": "ママ",
       "title": "機嫌のいいママになりたい! 更年期VS反抗期 母と娘のキレない関係 [コドモエBOOKS]",
       "due_date": "2026/12/15"
-    }
-  ],
-  "reservations": [
+    },
+    {
+      "member": "パパ",
+      "title": "セトウツミ 6 [SHŌNEN CHAMPION COMICS]",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "パパ",
+      "title": "セトウツミ 7 [SHŌNEN CHAMPION COMICS]",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "パパ",
+      "title": "セトウツミ 4 [少年チャンピオン・コミックス]",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "パパ",
+      "title": "セトウツミ 5 [少年チャンピオン・コミックス]",
+      "due_date": "2026/12/20"
+    },
     {
       "member": "ママ",
       "title": "ハイキュー!! 8 [ジャンプ・コミックス] [脱・“孤独の王様”]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/09"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 2 [BEAM COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/09"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 3 [BEAM COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/09"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 4 [BEAM COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/09"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 5 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/09"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 6 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/09"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 7 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/09"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 8 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/09"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 9 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/09"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 10 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/09"
+      "due_date": "2026/12/20"
     },
     {
       "member": "ママ",
       "title": "ハイキュー!! 12 [ジャンプ・コミックス] [試合開始!!]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": ""
+      "due_date": "2026/12/20"
     },
     {
       "member": "ママ",
       "title": "ハイキュー!! 13 [ジャンプ・コミックス] [アソビバ]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": ""
+      "due_date": "2026/12/20"
     },
+    {
+      "member": "はる",
+      "title": "にらめっこ!",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "はる",
+      "title": "LV999の村人 1",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "はる",
+      "title": "LV999の村人 2",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "はる",
+      "title": "LV999の村人 3",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "はる",
+      "title": "LV999の村人 4",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "はる",
+      "title": "LV999の村人 5",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "はる",
+      "title": "LV999の村人 6",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "はる",
+      "title": "セトウツミ 1 [少年チャンピオン・コミックス]",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "はる",
+      "title": "おふとんのなか、みせてみせて!",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 2 [BEAM COMIX]",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 3 [BEAM COMIX]",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 4 [BEAM COMIX]",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 5 [HARTA COMIX]",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 6 [HARTA COMIX]",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 7 [HARTA COMIX]",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 8 [HARTA COMIX]",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 9 [HARTA COMIX]",
+      "due_date": "2026/12/20"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 10 [HARTA COMIX]",
+      "due_date": "2026/12/20"
+    }
+  ],
+  "reservations": [
     {
       "member": "パパ",
       "title": "Claude Code徹底活用術 あらゆる仕事が爆速化する",
@@ -303,14 +249,35 @@
       "member": "パパ",
       "title": "60分でわかる!フィジカルAI最前線",
       "status": "予約解除可能",
-      "queue_rank": "2 / 2",
+      "queue_rank": "1 / 1",
       "pickup_deadline": ""
     },
     {
       "member": "パパ",
       "title": "部下としてのAI 世界一流エンジニアの進化術",
       "status": "予約解除可能",
-      "queue_rank": "5 / 5",
+      "queue_rank": "4 / 4",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "パパ",
+      "title": "セトウツミ 2 [少年チャンピオン・コミックス]",
+      "status": "予約解除可能",
+      "queue_rank": "1 / 1",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "パパ",
+      "title": "セトウツミ 3 [少年チャンピオン・コミックス]",
+      "status": "予約解除可能",
+      "queue_rank": "1 / 1",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "パパ",
+      "title": "セトウツミ 8 [少年チャンピオン・コミックス]",
+      "status": "予約解除可能",
+      "queue_rank": "1 / 1",
       "pickup_deadline": ""
     },
     {
@@ -359,7 +326,7 @@
       "member": "はる",
       "title": "キングダム 71 [ヤングジャンプコミックス]",
       "status": "予約解除可能",
-      "queue_rank": "14 / 30",
+      "queue_rank": "13 / 29",
       "pickup_deadline": ""
     },
     {
