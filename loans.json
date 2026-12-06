@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:17:01.147054+00:00",
+  "updated_at": "2026-12-06T08:47:42.840762+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -341,6 +341,41 @@
       "title": "キングダム 72 [ヤングジャンプコミックス]",
       "status": "予約解除可能",
       "queue_rank": "34 / 34",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 11 [HARTA COMIX]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 12 [HARTA COMIX]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 13 [HARTA COMIX]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 14 [HARTA COMIX]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "おうちで作れるダンジョン飯 公式レシピブック",
+      "status": "予約解除可能",
+      "queue_rank": "",
       "pickup_deadline": ""
     },
     {
