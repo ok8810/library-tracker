@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:05:51.937833+00:00",
+  "updated_at": "2026-12-07T15:06:18.108215+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -403,7 +403,7 @@
       "member": "ほの",
       "title": "ダンジョン飯 1 [BEAM COMIX]",
       "status": "予約解除可能",
-      "queue_rank": "1 / 1",
+      "queue_rank": "1 / 2",
       "pickup_deadline": ""
     }
   ]
