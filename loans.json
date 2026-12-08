@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:24:42.284225+00:00",
+  "updated_at": "2026-12-08T06:44:28.287145+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -295,6 +295,13 @@
       "pickup_deadline": "2026/12/15"
     },
     {
+      "member": "こちゃ",
+      "title": "おばけずし",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2026/12/15"
+    },
+    {
       "member": "パパ",
       "title": "Claude Code徹底活用術 あらゆる仕事が爆速化する",
       "status": "予約解除可能",
@@ -404,6 +411,13 @@
       "title": "ダンジョン飯 1 [BEAM COMIX]",
       "status": "予約解除可能",
       "queue_rank": "1 / 2",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "こちゃ",
+      "title": "パンどろぼうとさすらいラーメン",
+      "status": "予約解除可能",
+      "queue_rank": "53 / 54",
       "pickup_deadline": ""
     }
   ]
