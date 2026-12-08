@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:04:13.899706+00:00",
+  "updated_at": "2026-12-08T06:24:42.284225+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -240,6 +240,41 @@
   "reservations": [
     {
       "member": "ほの",
+      "title": "ダンジョン飯 11 [HARTA COMIX]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2026/12/15"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 12 [HARTA COMIX]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2026/12/15"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 13 [HARTA COMIX]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2026/12/15"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 14 [HARTA COMIX]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2026/12/15"
+    },
+    {
+      "member": "ほの",
+      "title": "おうちで作れるダンジョン飯 公式レシピブック",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2026/12/15"
+    },
+    {
+      "member": "ほの",
       "title": "れいぞうこのなつやすみ [とっておきのどうわ]",
       "status": "準備できました",
       "queue_rank": "",
@@ -258,41 +293,6 @@
       "status": "準備できました",
       "queue_rank": "",
       "pickup_deadline": "2026/12/15"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 11 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 12 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 13 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 14 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "ほの",
-      "title": "おうちで作れるダンジョン飯 公式レシピブック",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": ""
     },
     {
       "member": "パパ",
