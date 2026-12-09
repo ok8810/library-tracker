@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T07:37:47.488236+00:00",
+  "updated_at": "2026-12-09T11:04:56.697798+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -235,71 +235,86 @@
       "member": "ほの",
       "title": "ダンジョン飯 10 [HARTA COMIX]",
       "due_date": "2026/12/20"
-    }
-  ],
-  "reservations": [
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 11 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/15"
     },
     {
-      "member": "ほの",
-      "title": "ダンジョン飯 12 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/15"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 13 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/15"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 14 [HARTA COMIX]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/15"
-    },
-    {
-      "member": "ほの",
-      "title": "おうちで作れるダンジョン飯 公式レシピブック",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/15"
+      "member": "パパ",
+      "title": "教室で役立つ先生と先生になりたい人のためのマンガ100選",
+      "due_date": "2026/12/23"
     },
     {
       "member": "ほの",
       "title": "れいぞうこのなつやすみ [とっておきのどうわ]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/15"
+      "due_date": "2026/12/23"
     },
     {
       "member": "ほの",
       "title": "マリはすてきじゃない魔女",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/15"
+      "due_date": "2026/12/23"
+    },
+    {
+      "member": "ほの",
+      "title": "おうちで作れるダンジョン飯 公式レシピブック",
+      "due_date": "2026/12/23"
     },
     {
       "member": "ほの",
       "title": "キャベたまたんていなぞのゆうかいじけん [新・ともだちぶんこ] [[キャベたまたんていシリーズ]]",
-      "status": "準備できました",
-      "queue_rank": "",
-      "pickup_deadline": "2026/12/15"
+      "due_date": "2026/12/23"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 11 [HARTA COMIX]",
+      "due_date": "2026/12/23"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 12 [HARTA COMIX]",
+      "due_date": "2026/12/23"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 13 [HARTA COMIX]",
+      "due_date": "2026/12/23"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 14 [HARTA COMIX]",
+      "due_date": "2026/12/23"
     },
     {
       "member": "こちゃ",
       "title": "おばけずし",
-      "status": "準備できました",
+      "due_date": "2026/12/23"
+    }
+  ],
+  "reservations": [
+    {
+      "member": "パパ",
+      "title": "問題解決プロフェッショナル「思考と技術」",
+      "status": "予約解除可能",
       "queue_rank": "",
-      "pickup_deadline": "2026/12/15"
+      "pickup_deadline": ""
+    },
+    {
+      "member": "パパ",
+      "title": "自分の意見で生きていこう 「正解のない問題」に答えを出せる4つのステップ",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "パパ",
+      "title": "なぜゴッホは貧乏で、ピカソは金持ちだったのか? これからを幸せに生き抜くための新・資本論",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "パパ",
+      "title": "考えながら走る グローバル・キャリアを磨く「五つの力」",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
     },
     {
       "member": "パパ",
