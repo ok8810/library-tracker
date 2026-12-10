@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:13:55.491451+00:00",
+  "updated_at": "2026-12-10T14:17:25.128467+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -394,6 +394,20 @@
       "pickup_deadline": ""
     },
     {
+      "member": "ママ",
+      "title": "クレパスで描きました おいしい!イラストレッスン",
+      "status": "予約解除可能",
+      "queue_rank": "10 / 10",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ママ",
+      "title": "もっと!クレパスで描きました おいしい!イラストレッスン",
+      "status": "予約解除可能",
+      "queue_rank": "1 / 1",
+      "pickup_deadline": ""
+    },
+    {
       "member": "はる",
       "title": "キングダム 70 [ヤングジャンプコミックス]",
       "status": "予約解除可能",
@@ -426,6 +440,34 @@
       "title": "ダンジョン飯 1 [BEAM COMIX]",
       "status": "予約解除可能",
       "queue_rank": "1 / 2",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "こちゃ",
+      "title": "オントロジー構築入門",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "こちゃ",
+      "title": "誰でもわかる!業務フローチャートのつくり方",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "こちゃ",
+      "title": "お?かお! [あかちゃんがよろこぶうごくえほん]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "こちゃ",
+      "title": "トイレでできた モンテッソーリのせいかつえほん",
+      "status": "予約解除可能",
+      "queue_rank": "",
       "pickup_deadline": ""
     },
     {
