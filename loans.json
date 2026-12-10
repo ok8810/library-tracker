@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T17:52:17.446686+00:00",
+  "updated_at": "2026-12-10T07:32:46.543475+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -291,30 +291,30 @@
     {
       "member": "パパ",
       "title": "問題解決プロフェッショナル「思考と技術」",
-      "status": "予約解除可能",
+      "status": "準備できました",
       "queue_rank": "",
-      "pickup_deadline": ""
+      "pickup_deadline": "2026/12/17"
     },
     {
       "member": "パパ",
       "title": "自分の意見で生きていこう 「正解のない問題」に答えを出せる4つのステップ",
-      "status": "予約解除可能",
+      "status": "準備できました",
       "queue_rank": "",
-      "pickup_deadline": ""
+      "pickup_deadline": "2026/12/17"
     },
     {
       "member": "パパ",
       "title": "なぜゴッホは貧乏で、ピカソは金持ちだったのか? これからを幸せに生き抜くための新・資本論",
-      "status": "予約解除可能",
+      "status": "準備できました",
       "queue_rank": "",
-      "pickup_deadline": ""
+      "pickup_deadline": "2026/12/17"
     },
     {
       "member": "パパ",
       "title": "考えながら走る グローバル・キャリアを磨く「五つの力」",
-      "status": "予約解除可能",
+      "status": "準備できました",
       "queue_rank": "",
-      "pickup_deadline": ""
+      "pickup_deadline": "2026/12/17"
     },
     {
       "member": "パパ",
@@ -411,7 +411,7 @@
       "member": "はる",
       "title": "ふつつかな悪女ではございますが 13 雛宮蝶鼠とりかえ伝 [一迅社ノベルス]",
       "status": "予約解除可能",
-      "queue_rank": "7 / 12",
+      "queue_rank": "7 / 13",
       "pickup_deadline": ""
     },
     {
@@ -432,7 +432,7 @@
       "member": "こちゃ",
       "title": "パンどろぼうとさすらいラーメン",
       "status": "予約解除可能",
-      "queue_rank": "53 / 57",
+      "queue_rank": "52 / 56",
       "pickup_deadline": ""
     }
   ]
