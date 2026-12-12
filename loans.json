@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:17:03.621919+00:00",
+  "updated_at": "2026-12-12T14:40:57.900943+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -475,6 +475,20 @@
       "title": "パンどろぼうとさすらいラーメン",
       "status": "予約解除可能",
       "queue_rank": "50 / 58",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "こちゃ",
+      "title": "パンどろぼうとスイーツおうじ",
+      "status": "予約解除可能",
+      "queue_rank": "4 / 4",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "こちゃ",
+      "title": "でもそんなことはおかまいなしにあげたてのコロッケをたべる。",
+      "status": "予約解除可能",
+      "queue_rank": "1 / 1",
       "pickup_deadline": ""
     }
   ]
