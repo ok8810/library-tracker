@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:45:47.236052+00:00",
+  "updated_at": "2026-12-12T09:23:11.545261+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -345,6 +345,13 @@
       "pickup_deadline": "2026/12/18"
     },
     {
+      "member": "ママ",
+      "title": "ハイキュー!! 11 [ジャンプ・コミックス] [上]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
       "member": "パパ",
       "title": "Claude Code徹底活用術 あらゆる仕事が爆速化する",
       "status": "予約解除可能",
@@ -416,23 +423,16 @@
     },
     {
       "member": "ママ",
-      "title": "ハイキュー!! 11 [ジャンプ・コミックス] [上]",
-      "status": "予約解除可能",
-      "queue_rank": "1 / 1",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "ママ",
       "title": "クレパスで描きました おいしい!イラストレッスン",
       "status": "予約解除可能",
-      "queue_rank": "10 / 10",
+      "queue_rank": "10 / 11",
       "pickup_deadline": ""
     },
     {
       "member": "ママ",
       "title": "もっと!クレパスで描きました おいしい!イラストレッスン",
       "status": "予約解除可能",
-      "queue_rank": "1 / 1",
+      "queue_rank": "1 / 2",
       "pickup_deadline": ""
     },
     {
@@ -474,7 +474,7 @@
       "member": "こちゃ",
       "title": "パンどろぼうとさすらいラーメン",
       "status": "予約解除可能",
-      "queue_rank": "52 / 58",
+      "queue_rank": "50 / 58",
       "pickup_deadline": ""
     }
   ]
