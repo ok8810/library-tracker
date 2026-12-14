@@ -1,11 +1,6 @@
 {
-  "updated_at": "2026-12-14T10:38:49.223537+00:00",
+  "updated_at": "2026-12-14T13:52:54.912094+00:00",
   "loans": [
-    {
-      "member": "パパ",
-      "title": "THE TEAM5つの法則 [NEWSPICKS BOOK]",
-      "due_date": "2026/12/15"
-    },
     {
       "member": "ママ",
       "title": "ハイキュー!! 6 [ジャンプ・コミックス] [ザ・セッター対決]",
@@ -20,16 +15,6 @@
       "member": "ママ",
       "title": "機嫌のいいママになりたい! 更年期VS反抗期 母と娘のキレない関係 [コドモエBOOKS]",
       "due_date": "2026/12/15"
-    },
-    {
-      "member": "パパ",
-      "title": "セトウツミ 6 [SHŌNEN CHAMPION COMICS]",
-      "due_date": "2026/12/20"
-    },
-    {
-      "member": "パパ",
-      "title": "セトウツミ 7 [SHŌNEN CHAMPION COMICS]",
-      "due_date": "2026/12/20"
     },
     {
       "member": "パパ",
@@ -235,6 +220,21 @@
       "member": "はる",
       "title": "あぶない!だめだめやっちゃだめ",
       "due_date": "2026/12/24"
+    },
+    {
+      "member": "パパ",
+      "title": "THE TEAM5つの法則 [NEWSPICKS BOOK]",
+      "due_date": "2027/01/05"
+    },
+    {
+      "member": "パパ",
+      "title": "セトウツミ 6 [SHŌNEN CHAMPION COMICS]",
+      "due_date": "2027/01/05"
+    },
+    {
+      "member": "パパ",
+      "title": "セトウツミ 7 [SHŌNEN CHAMPION COMICS]",
+      "due_date": "2027/01/05"
     }
   ],
   "reservations": [
