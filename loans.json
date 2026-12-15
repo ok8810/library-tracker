@@ -1,14 +1,9 @@
 {
-  "updated_at": "2026-12-14T20:44:21.755999+00:00",
+  "updated_at": "2026-12-15T13:23:47.361905+00:00",
   "loans": [
     {
       "member": "ママ",
       "title": "ハイキュー!! 6 [ジャンプ・コミックス] [ザ・セッター対決]",
-      "due_date": "2026/12/15"
-    },
-    {
-      "member": "ママ",
-      "title": "ハイキュー!! 7 [ジャンプ・コミックス] [進化]",
       "due_date": "2026/12/15"
     },
     {
@@ -235,6 +230,11 @@
       "member": "パパ",
       "title": "セトウツミ 7 [SHŌNEN CHAMPION COMICS]",
       "due_date": "2027/01/05"
+    },
+    {
+      "member": "ママ",
+      "title": "ハイキュー!! 7 [ジャンプ・コミックス] [進化]",
+      "due_date": "2027/01/05"
     }
   ],
   "reservations": [
@@ -309,31 +309,45 @@
       "pickup_deadline": "2026/12/20"
     },
     {
+      "member": "パパ",
+      "title": "セトウツミ 2 [少年チャンピオン・コミックス]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2026/12/22"
+    },
+    {
+      "member": "パパ",
+      "title": "セトウツミ 3 [少年チャンピオン・コミックス]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2026/12/22"
+    },
+    {
       "member": "ほの",
       "title": "ダンジョン飯 1 [BEAM COMIX]",
-      "status": "移送中",
+      "status": "準備できました",
       "queue_rank": "",
-      "pickup_deadline": ""
+      "pickup_deadline": "2026/12/22"
     },
     {
       "member": "こちゃ",
       "title": "パンどろぼうとスイーツおうじ",
-      "status": "移送中",
+      "status": "準備できました",
       "queue_rank": "",
-      "pickup_deadline": ""
+      "pickup_deadline": "2026/12/22"
     },
     {
       "member": "こちゃ",
       "title": "でもそんなことはおかまいなしにあげたてのコロッケをたべる。",
-      "status": "移送中",
+      "status": "準備できました",
       "queue_rank": "",
-      "pickup_deadline": ""
+      "pickup_deadline": "2026/12/22"
     },
     {
       "member": "パパ",
       "title": "Claude Code徹底活用術 あらゆる仕事が爆速化する",
       "status": "予約解除可能",
-      "queue_rank": "4 / 6",
+      "queue_rank": "3 / 5",
       "pickup_deadline": ""
     },
     {
@@ -351,38 +365,24 @@
       "pickup_deadline": ""
     },
     {
-      "member": "パパ",
-      "title": "セトウツミ 2 [少年チャンピオン・コミックス]",
-      "status": "予約解除可能",
-      "queue_rank": "1 / 1",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "パパ",
-      "title": "セトウツミ 3 [少年チャンピオン・コミックス]",
-      "status": "予約解除可能",
-      "queue_rank": "1 / 1",
-      "pickup_deadline": ""
-    },
-    {
       "member": "ママ",
       "title": "ハイキュー!! 2 [ジャンプ・コミックス] [頂の景色]",
       "status": "予約解除可能",
-      "queue_rank": "1 / 3",
+      "queue_rank": "1 / 2",
       "pickup_deadline": ""
     },
     {
       "member": "ママ",
       "title": "ハイキュー!! 3 [ジャンプ・コミックス] [チーム烏野、始動]",
       "status": "予約解除可能",
-      "queue_rank": "1 / 3",
+      "queue_rank": "1 / 2",
       "pickup_deadline": ""
     },
     {
       "member": "ママ",
       "title": "ハイキュー!! 9 [ジャンプ・コミックス] [欲]",
       "status": "予約解除可能",
-      "queue_rank": "3 / 3",
+      "queue_rank": "2 / 2",
       "pickup_deadline": ""
     },
     {
@@ -438,7 +438,7 @@
       "member": "こちゃ",
       "title": "パンどろぼうとさすらいラーメン",
       "status": "予約解除可能",
-      "queue_rank": "47 / 56",
+      "queue_rank": "46 / 58",
       "pickup_deadline": ""
     }
   ]
