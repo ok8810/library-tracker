@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:50:26.374611+00:00",
+  "updated_at": "2026-12-20T01:48:34.557381+00:00",
   "loans": [
     {
       "member": "ママ",
@@ -9,46 +9,6 @@
     {
       "member": "ほの",
       "title": "ダンジョン飯 2 [BEAM COMIX]",
-      "due_date": "2026/12/20"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 3 [BEAM COMIX]",
-      "due_date": "2026/12/20"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 4 [BEAM COMIX]",
-      "due_date": "2026/12/20"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 5 [HARTA COMIX]",
-      "due_date": "2026/12/20"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 6 [HARTA COMIX]",
-      "due_date": "2026/12/20"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 7 [HARTA COMIX]",
-      "due_date": "2026/12/20"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 8 [HARTA COMIX]",
-      "due_date": "2026/12/20"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 9 [HARTA COMIX]",
-      "due_date": "2026/12/20"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 10 [HARTA COMIX]",
       "due_date": "2026/12/20"
     },
     {
@@ -74,26 +34,6 @@
     {
       "member": "ほの",
       "title": "キャベたまたんていなぞのゆうかいじけん [新・ともだちぶんこ] [[キャベたまたんていシリーズ]]",
-      "due_date": "2026/12/23"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 11 [HARTA COMIX]",
-      "due_date": "2026/12/23"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 12 [HARTA COMIX]",
-      "due_date": "2026/12/23"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 13 [HARTA COMIX]",
-      "due_date": "2026/12/23"
-    },
-    {
-      "member": "ほの",
-      "title": "ダンジョン飯 14 [HARTA COMIX]",
       "due_date": "2026/12/23"
     },
     {
@@ -300,6 +240,66 @@
       "member": "はる",
       "title": "おふとんのなか、みせてみせて!",
       "due_date": "2027/01/09"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 3 [BEAM COMIX]",
+      "due_date": "2027/01/10"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 4 [BEAM COMIX]",
+      "due_date": "2027/01/10"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 5 [HARTA COMIX]",
+      "due_date": "2027/01/10"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 6 [HARTA COMIX]",
+      "due_date": "2027/01/10"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 7 [HARTA COMIX]",
+      "due_date": "2027/01/10"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 8 [HARTA COMIX]",
+      "due_date": "2027/01/10"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 9 [HARTA COMIX]",
+      "due_date": "2027/01/10"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 10 [HARTA COMIX]",
+      "due_date": "2027/01/10"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 11 [HARTA COMIX]",
+      "due_date": "2027/01/10"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 12 [HARTA COMIX]",
+      "due_date": "2027/01/10"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 13 [HARTA COMIX]",
+      "due_date": "2027/01/10"
+    },
+    {
+      "member": "ほの",
+      "title": "ダンジョン飯 14 [HARTA COMIX]",
+      "due_date": "2027/01/10"
     }
   ],
   "reservations": [
@@ -385,6 +385,55 @@
       "title": "キングダム 72 [ヤングジャンプコミックス]",
       "status": "予約解除可能",
       "queue_rank": "33 / 34",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "キャベたまたんてい空とぶハンバーガーじけん [新・ともだちぶんこ] [[キャベたまたんていシリーズ]]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "わかったさんのチョコレート [わかったさんのあたらしいおかしシリーズ]",
+      "status": "予約解除可能",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "はたらく細胞 01 [シリウスKC]",
+      "status": "予約解除可能",
+      "queue_rank": "2 / 2",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "はたらく細胞 02 [シリウスKC]",
+      "status": "予約解除可能",
+      "queue_rank": "1 / 1",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "はたらく細胞 03 [シリウスKC]",
+      "status": "予約解除可能",
+      "queue_rank": "1 / 1",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "はたらく細胞 04 [シリウスKC]",
+      "status": "予約解除可能",
+      "queue_rank": "1 / 1",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ほの",
+      "title": "はたらく細胞 05 [シリウスKC]",
+      "status": "予約解除可能",
+      "queue_rank": "2 / 2",
       "pickup_deadline": ""
     },
     {
