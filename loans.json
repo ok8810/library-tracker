@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:46:55.042699+00:00",
+  "updated_at": "2026-12-20T06:11:33.905480+00:00",
   "loans": [
     {
       "member": "ママ",
@@ -308,11 +308,53 @@
       "title": "60分でわかる!フィジカルAI最前線",
       "status": "準備できました",
       "queue_rank": "",
-      "pickup_deadline": ""
+      "pickup_deadline": "2026/12/27"
+    },
+    {
+      "member": "ママ",
+      "title": "名探偵コナン&理科探偵団 3 [コナンと学ぶ植物]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2026/12/27"
+    },
+    {
+      "member": "ママ",
+      "title": "名探偵コナン&理科探偵団 5 [コナンと学ぶ天気と気象]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2026/12/27"
+    },
+    {
+      "member": "ほの",
+      "title": "わかったさんのチョコレート [わかったさんのあたらしいおかしシリーズ]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2026/12/27"
+    },
+    {
+      "member": "こちゃ",
+      "title": "これから科学者になる君へ 寺田寅彦エッセイ集 [角川まんが学習シリーズ] [まんがで名作]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2026/12/27"
+    },
+    {
+      "member": "こちゃ",
+      "title": "ロウソクの科学 [角川まんが学習シリーズ] [まんがで名作]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2026/12/27"
     },
     {
       "member": "ママ",
       "title": "もっと!クレパスで描きました おいしい!イラストレッスン",
+      "status": "移送中",
+      "queue_rank": "",
+      "pickup_deadline": ""
+    },
+    {
+      "member": "ママ",
+      "title": "名探偵コナン&理科探偵団 2 [コナンと学ぶ宇宙と隕石]",
       "status": "移送中",
       "queue_rank": "",
       "pickup_deadline": ""
@@ -382,28 +424,7 @@
     },
     {
       "member": "ママ",
-      "title": "名探偵コナン&理科探偵団 2 [コナンと学ぶ宇宙と隕石]",
-      "status": "予約解除可能",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "ママ",
-      "title": "名探偵コナン&理科探偵団 3 [コナンと学ぶ植物]",
-      "status": "予約解除可能",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "ママ",
       "title": "名探偵コナン&理科探偵団 4 [コナンと学ぶ乗り物]",
-      "status": "予約解除可能",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "ママ",
-      "title": "名探偵コナン&理科探偵団 5 [コナンと学ぶ天気と気象]",
       "status": "予約解除可能",
       "queue_rank": "",
       "pickup_deadline": ""
@@ -466,13 +487,6 @@
     },
     {
       "member": "ほの",
-      "title": "わかったさんのチョコレート [わかったさんのあたらしいおかしシリーズ]",
-      "status": "予約解除可能",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "ほの",
       "title": "はたらく細胞 01 [シリウスKC]",
       "status": "予約解除可能",
       "queue_rank": "2 / 2",
@@ -508,20 +522,6 @@
     },
     {
       "member": "こちゃ",
-      "title": "これから科学者になる君へ 寺田寅彦エッセイ集 [角川まんが学習シリーズ] [まんがで名作]",
-      "status": "予約解除可能",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "こちゃ",
-      "title": "ロウソクの科学 [角川まんが学習シリーズ] [まんがで名作]",
-      "status": "予約解除可能",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "こちゃ",
       "title": "天地創造デザイン部へんな生きもの造ってみた。 おもしろ空想科学事典",
       "status": "予約解除可能",
       "queue_rank": "",
@@ -531,7 +531,7 @@
       "member": "こちゃ",
       "title": "パンどろぼうとさすらいラーメン",
       "status": "予約解除可能",
-      "queue_rank": "45 / 61",
+      "queue_rank": "44 / 60",
       "pickup_deadline": ""
     },
     {
