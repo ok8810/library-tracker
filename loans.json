@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:49:50.599005+00:00",
+  "updated_at": "2026-12-22T06:33:47.835333+00:00",
   "loans": [
     {
       "member": "ママ",
@@ -353,8 +353,50 @@
       "pickup_deadline": "2026/12/27"
     },
     {
+      "member": "パパ",
+      "title": "日本の歴史 1 [小学館版学習まんが] [日本文化のあけぼの]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2027/01/05"
+    },
+    {
+      "member": "パパ",
+      "title": "日本の歴史 2 [小学館版学習まんが] [律令国家への道]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2027/01/05"
+    },
+    {
+      "member": "パパ",
+      "title": "日本の歴史 3 [小学館版学習まんが] [平城京と政争の時代]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2027/01/05"
+    },
+    {
+      "member": "パパ",
+      "title": "いちえふ 上 福島第一原子力発電所労働記 [講談社文庫]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2027/01/05"
+    },
+    {
+      "member": "パパ",
+      "title": "いちえふ 下 福島第一原子力発電所労働記 [講談社文庫]",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2027/01/05"
+    },
+    {
       "member": "ママ",
       "title": "もっと!クレパスで描きました おいしい!イラストレッスン",
+      "status": "準備できました",
+      "queue_rank": "",
+      "pickup_deadline": "2027/01/05"
+    },
+    {
+      "member": "ママ",
+      "title": "名探偵コナン&理科探偵団 1 [コナンと学ぶ絶滅動物]",
       "status": "準備できました",
       "queue_rank": "",
       "pickup_deadline": "2027/01/05"
@@ -374,53 +416,11 @@
       "pickup_deadline": "2027/01/05"
     },
     {
-      "member": "パパ",
-      "title": "日本の歴史 1 [小学館版学習まんが] [日本文化のあけぼの]",
-      "status": "移送中",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "パパ",
-      "title": "日本の歴史 2 [小学館版学習まんが] [律令国家への道]",
-      "status": "移送中",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "パパ",
-      "title": "日本の歴史 3 [小学館版学習まんが] [平城京と政争の時代]",
-      "status": "移送中",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "パパ",
-      "title": "いちえふ 上 福島第一原子力発電所労働記 [講談社文庫]",
-      "status": "移送中",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "パパ",
-      "title": "いちえふ 下 福島第一原子力発電所労働記 [講談社文庫]",
-      "status": "移送中",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
-      "member": "ママ",
-      "title": "名探偵コナン&理科探偵団 1 [コナンと学ぶ絶滅動物]",
-      "status": "移送中",
-      "queue_rank": "",
-      "pickup_deadline": ""
-    },
-    {
       "member": "こちゃ",
       "title": "天地創造デザイン部へんな生きもの造ってみた。 おもしろ空想科学事典",
-      "status": "移送中",
+      "status": "準備できました",
       "queue_rank": "",
-      "pickup_deadline": ""
+      "pickup_deadline": "2027/01/05"
     },
     {
       "member": "パパ",
@@ -538,7 +538,7 @@
       "member": "こちゃ",
       "title": "パンどろぼうとさすらいラーメン",
       "status": "予約解除可能",
-      "queue_rank": "44 / 62",
+      "queue_rank": "44 / 63",
       "pickup_deadline": ""
     },
     {
