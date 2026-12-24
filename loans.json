@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:08:54.304458+00:00",
+  "updated_at": "2026-12-24T05:54:26.655879+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -389,21 +389,21 @@
       "member": "ママ",
       "title": "クレパスで描きました おいしい!イラストレッスン",
       "status": "予約解除可能",
-      "queue_rank": "8 / 9",
+      "queue_rank": "8 / 10",
       "pickup_deadline": ""
     },
     {
       "member": "はる",
       "title": "キングダム 70 [ヤングジャンプコミックス]",
       "status": "予約解除可能",
-      "queue_rank": "10 / 24",
+      "queue_rank": "10 / 25",
       "pickup_deadline": ""
     },
     {
       "member": "はる",
       "title": "キングダム 71 [ヤングジャンプコミックス]",
       "status": "予約解除可能",
-      "queue_rank": "13 / 29",
+      "queue_rank": "13 / 30",
       "pickup_deadline": ""
     },
     {
@@ -417,7 +417,7 @@
       "member": "はる",
       "title": "キングダム 72 [ヤングジャンプコミックス]",
       "status": "予約解除可能",
-      "queue_rank": "33 / 34",
+      "queue_rank": "33 / 35",
       "pickup_deadline": ""
     },
     {
