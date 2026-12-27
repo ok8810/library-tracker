@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:26:46.487501+00:00",
+  "updated_at": "2026-12-27T05:31:03.237384+00:00",
   "loans": [
     {
       "member": "パパ",
@@ -396,14 +396,14 @@
       "member": "はる",
       "title": "キングダム 70 [ヤングジャンプコミックス]",
       "status": "予約解除可能",
-      "queue_rank": "10 / 25",
+      "queue_rank": "10 / 24",
       "pickup_deadline": ""
     },
     {
       "member": "はる",
       "title": "キングダム 71 [ヤングジャンプコミックス]",
       "status": "予約解除可能",
-      "queue_rank": "12 / 29",
+      "queue_rank": "12 / 28",
       "pickup_deadline": ""
     },
     {
@@ -417,7 +417,7 @@
       "member": "はる",
       "title": "キングダム 72 [ヤングジャンプコミックス]",
       "status": "予約解除可能",
-      "queue_rank": "33 / 36",
+      "queue_rank": "32 / 35",
       "pickup_deadline": ""
     },
     {
